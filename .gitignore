@@ -1,0 +1,22 @@
+# Logs
+*.log
+
+# Archives
+*.tar.gz
+*.tar
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
